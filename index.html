@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0a4fbe">
+  <title>Alexander Demchenko - Contact Card</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="xp-app">
+  <header class="titlebar">
+    <div class="title-left"><span class="win-mark">⊞</span><span>Alexander Demchenko - Contact Card</span></div>
+    <div class="controls" aria-hidden="true"><b>—</b><b>□</b><b class="close">×</b></div>
+  </header>
+
+  <section class="hero panel">
+    <div class="xp-logo" aria-hidden="true">
+      <div class="logo-grid"><i></i><i></i><i></i><i></i></div>
+      <div class="logo-caption"><small>Microsoft</small><strong>Windows<span>xp</span></strong></div>
+    </div>
+    <div>
+      <h1>Alexander Demchenko</h1>
+      <p class="tagline">Traveling the world · Always up for a good chat</p>
+      <p class="welcome">🌍 <b>Nice to meet you!</b></p>
+      <p class="welcome">👥 <b>Let’s stay in touch.</b></p>
+    </div>
+  </section>
+
+  <section class="window">
+    <div class="window-title">Connect</div>
+    <div class="contact-list">
+      <a href="https://t.me/demchenko00" target="_blank" rel="noopener noreferrer" class="row">
+        <span class="icon telegram">✈</span><span><b>Telegram</b><small>t.me/demchenko00</small></span><em>›</em>
+      </a>
+      <a href="https://wa.me/79678689529" target="_blank" rel="noopener noreferrer" class="row">
+        <span class="icon whatsapp">☎</span><span><b>WhatsApp</b><small>wa.me/79678689529</small></span><em>›</em>
+      </a>
+      <a href="https://www.instagram.com/demchenko_574?igsh=MWp6aml3dGhtbmExZw%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" class="row">
+        <span class="icon instagram">◎</span><span><b>Instagram</b><small>instagram.com/demchenko_574</small></span><em>›</em>
+      </a>
+      <a href="https://www.linkedin.com/in/%D0%B0%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80-%D0%B4%D0%B5%D0%BC%D1%87%D0%B5%D0%BD%D0%BA%D0%BE-292b65329" target="_blank" rel="noopener noreferrer" class="row">
+        <span class="icon linkedin">in</span><span><b>LinkedIn</b><small>linkedin.com/in/alexander-demchenko</small></span><em>›</em>
+      </a>
+    </div>
+  </section>
+
+  <button id="addContact" class="add-contact panel" type="button">
+    <span class="book">📇</span><span><b>Add Contact</b><small>Save my contact to your phone.</small></span><em>›</em>
+  </button>
+
+  <section class="window collapsible open">
+    <button class="window-title toggle" type="button" aria-expanded="true"><span>Crypto</span><span>⌃</span></button>
+    <div class="content">
+      <div class="crypto-lead"><span>🪙</span><b>Support me or send<br>crypto if needed.</b></div>
+      <div class="uid-box">
+        <div><small>BYBIT UID</small><strong id="uid">100711102</strong></div>
+        <button id="copyUid" class="xp-button" type="button">📋 Copy</button>
+      </div>
+      <p id="copyStatus" class="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section class="window collapsible open">
+    <button class="window-title toggle" type="button" aria-expanded="true"><span>About</span><span>⌃</span></button>
+    <div class="content about">
+      <div>
+        <p>🖥️ Based in: Russia</p>
+        <p>🏆 Interests: Travel, Crypto, Technology</p>
+        <p>✉️ Open for collaboration and new ideas!</p>
+      </div>
+      <div class="bliss" aria-label="Windows XP style landscape"><span class="hill"></span><span class="cloud c1"></span><span class="cloud c2"></span></div>
+    </div>
+  </section>
+
+  <p class="thanks">Thanks for visiting! 🙂</p>
+
+  <footer class="taskbar">
+    <div class="start"><span>⊞</span> start</div>
+    <div class="tray"><span>EN</span><span>🔊</span><time id="clock">--:--</time></div>
+  </footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

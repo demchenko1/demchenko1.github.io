@@ -173,3 +173,4 @@ if (copyUID) {
     setTimeout(() => { def.style.display = 'inline'; suc.style.display = 'none'; }, 2000);
   });
 }
+

@@ -1,4 +1,82 @@
 (() => {
+  const contactWindow = document.getElementById("contactWindow");
+  const windowTitle = document.getElementById("windowTitle");
+  const shortcut = document.getElementById("shortcut");
+  const taskButton = document.getElementById("taskButton");
+  const startButton = document.getElementById("startButton");
+  const startMenu = document.getElementById("startMenu");
+  const startContact = document.getElementById("startContact");
+  const maximize = document.getElementById("maximize");
+
+  function setMaximized(maximized) {
+    contactWindow.classList.toggle("maximized", maximized);
+    const label = maximized ? "Restore window size" : "Maximize";
+    maximize.textContent = maximized ? "❐" : "□";
+    maximize.setAttribute("aria-label", label);
+    maximize.title = label;
+  }
+
+  function setStartOpen(open) {
+    startMenu.hidden = !open;
+    startButton.setAttribute("aria-expanded", String(open));
+    if (open) startContact.focus();
+  }
+
+  function openWindow() {
+    setStartOpen(false);
+    contactWindow.hidden = false;
+    taskButton.hidden = false;
+    taskButton.setAttribute("aria-pressed", "true");
+    windowTitle.focus();
+  }
+
+  function minimizeWindow() {
+    contactWindow.hidden = true;
+    taskButton.setAttribute("aria-pressed", "false");
+    taskButton.focus();
+  }
+
+  shortcut.addEventListener("click", openWindow);
+  startContact.addEventListener("click", openWindow);
+  taskButton.addEventListener("click", () => {
+    if (contactWindow.hidden) openWindow();
+    else minimizeWindow();
+  });
+  document.getElementById("minimize").addEventListener("click", minimizeWindow);
+  maximize.addEventListener("click", () => {
+    setMaximized(!contactWindow.classList.contains("maximized"));
+  });
+  document.getElementById("close").addEventListener("click", () => {
+    contactWindow.hidden = true;
+    taskButton.hidden = true;
+    setMaximized(false);
+    contactWindow.querySelector(".window-body").scrollTop = 0;
+    shortcut.focus();
+  });
+
+  startButton.addEventListener("click", () => setStartOpen(startMenu.hidden));
+  document.addEventListener("click", event => {
+    if (!startMenu.hidden && !startMenu.contains(event.target) && !startButton.contains(event.target)) {
+      setStartOpen(false);
+    }
+  });
+  document.addEventListener("focusin", event => {
+    if (!startMenu.hidden && !startMenu.contains(event.target) && event.target !== startButton) {
+      setStartOpen(false);
+    }
+  });
+  document.addEventListener("keydown", event => {
+    if (event.key === "Escape" && !startMenu.hidden) {
+      setStartOpen(false);
+      startButton.focus();
+    }
+  });
+
+  shortcut.hidden = false;
+  taskButton.hidden = false;
+  startButton.hidden = false;
+  document.getElementById("windowControls").hidden = false;
+
   const contact = {
     firstName: "Alexander",
     lastName: "Demchenko",

@@ -10,15 +10,15 @@
 <body>
 <div class="desktop">
   <div class="workspace">
-    <button id="shortcut" class="shortcut" type="button" aria-controls="contactWindow" hidden>
+    <button id="shortcut" class="shortcut" type="button" aria-label="Open Alexander Demchenko contact card" aria-controls="contactWindow" hidden>
       <span class="shortcut-icon" aria-hidden="true">📇</span>
-      <span>Contact Card</span>
+      <span>Alexander<br>Demchenko</span>
     </button>
-    <main id="contactWindow" class="xp-app" aria-labelledby="windowTitle">
+    <main id="contactWindow" class="xp-app maximized" aria-labelledby="windowTitle">
       <header class="titlebar">
         <div class="title-left">
           <span class="win-mark" aria-hidden="true">📇</span>
-          <span id="windowTitle" tabindex="-1">Contact Card</span>
+          <span id="windowTitle" tabindex="-1">Alexander Demchenko</span>
         </div>
         <div class="controls" id="windowControls" hidden>
           <button id="minimize" type="button" aria-label="Minimize" title="Minimize">−</button>
@@ -28,16 +28,14 @@
       </header>
       <div class="window-body">
 
-        <section class="hero panel">
+        <section class="hero">
           <div class="xp-logo" aria-hidden="true">
             <div class="logo-grid"><i></i><i></i><i></i><i></i></div>
             <div class="logo-caption"><small>Microsoft</small><strong>Windows<span>xp</span></strong></div>
           </div>
           <div>
             <h1>Alexander Demchenko</h1>
-            <p class="tagline">Traveling the world · Always up for a good chat</p>
-            <p class="welcome">🌍 <b>Nice to meet you!</b></p>
-            <p class="welcome">👥 <b>Let’s stay in touch.</b></p>
+            <p class="welcome">👥 Nice to meet you!</p>
           </div>
         </section>
 
@@ -45,10 +43,10 @@
           <div class="window-title">Connect</div>
           <div class="contact-list">
             <a href="https://t.me/demchenko00" target="_blank" rel="noopener noreferrer" class="row">
-              <span class="icon telegram">✈</span><span><b>Telegram</b><small>t.me/demchenko00</small></span><em>›</em>
+              <span class="icon telegram">✈︎</span><span><b>Telegram</b><small>t.me/demchenko00</small></span><em>›</em>
             </a>
             <a href="https://wa.me/79678689529" target="_blank" rel="noopener noreferrer" class="row">
-              <span class="icon whatsapp">☎</span><span><b>WhatsApp</b><small>wa.me/79678689529</small></span><em>›</em>
+              <span class="icon whatsapp">☎︎</span><span><b>WhatsApp</b><small>wa.me/79678689529</small></span><em>›</em>
             </a>
             <a href="https://www.instagram.com/demchenko_574?igsh=MWp6aml3dGhtbmExZw%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" class="row">
               <span class="icon instagram">◎</span><span><b>Instagram</b><small>instagram.com/demchenko_574</small></span><em>›</em>
@@ -56,34 +54,23 @@
             <a href="https://www.linkedin.com/in/%D0%B0%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80-%D0%B4%D0%B5%D0%BC%D1%87%D0%B5%D0%BD%D0%BA%D0%BE-292b65329" target="_blank" rel="noopener noreferrer" class="row">
               <span class="icon linkedin">in</span><span><b>LinkedIn</b><small>linkedin.com/in/alexander-demchenko</small></span><em>›</em>
             </a>
+            <button id="addContact" class="row add-contact" type="button">
+              <span class="book" aria-hidden="true">📇</span>
+              <span><b>Add Contact</b><small>Save my contact to your phone.</small></span>
+              <em aria-hidden="true">›</em>
+            </button>
           </div>
         </section>
 
-        <button id="addContact" class="add-contact panel" type="button">
-          <span class="book">📇</span><span><b>Add Contact</b><small>Save my contact to your phone.</small></span><em>›</em>
-        </button>
-
         <section class="window collapsible open">
-          <button class="window-title toggle" type="button" aria-expanded="true"><span>Crypto</span><span>⌃</span></button>
+          <button class="window-title toggle" type="button" aria-expanded="true"><span>Crypto</span><span aria-hidden="true">⌃</span></button>
           <div class="content">
-            <div class="crypto-lead"><span>🪙</span><b>Support me or send<br>crypto if needed.</b></div>
+            <div class="crypto-lead"><span>🪙</span><span>You can send crypto here.</span></div>
             <div class="uid-box">
               <div><small>BYBIT UID</small><strong id="uid">100711102</strong></div>
               <button id="copyUid" class="xp-button" type="button">📋 Copy</button>
             </div>
             <p id="copyStatus" class="status" aria-live="polite"></p>
-          </div>
-        </section>
-
-        <section class="window collapsible open">
-          <button class="window-title toggle" type="button" aria-expanded="true"><span>About</span><span>⌃</span></button>
-          <div class="content about">
-            <div>
-              <p>🖥️ Based in: Russia</p>
-              <p>🏆 Interests: Travel, Crypto, Technology</p>
-              <p>✉️ Open for collaboration and new ideas!</p>
-            </div>
-            <div class="bliss" aria-label="Windows XP style landscape"><span class="hill"></span><span class="cloud c1"></span><span class="cloud c2"></span></div>
           </div>
         </section>
 
@@ -97,15 +84,28 @@
       <span aria-hidden="true">⊞</span> Start
     </button>
     <button id="taskButton" class="task-button" type="button" aria-controls="contactWindow" aria-pressed="true" hidden>
-      <span aria-hidden="true">📇</span> <span>Contact Card</span>
+      <span aria-hidden="true">📇</span> <span>Alexander Demchenko</span>
     </button>
-    <div class="tray"><time id="clock">--:--</time></div>
+    <div class="tray"><span>EN</span><span aria-hidden="true">🔊</span><time id="clock">--:--</time></div>
     <nav id="startMenu" class="start-menu" aria-label="Start" hidden>
       <div class="start-profile">Alexander Demchenko</div>
       <button id="startContact" type="button"><span aria-hidden="true">📇</span> Contact Card</button>
     </nav>
   </footer>
 </div>
+<dialog id="closeDialog" class="close-dialog" aria-labelledby="closeTitle" aria-describedby="closeMessage">
+  <form method="dialog">
+    <header class="titlebar">
+      <strong id="closeTitle">Close</strong>
+      <button class="dialog-close" value="cancel" aria-label="Cancel closing">×</button>
+    </header>
+    <p id="closeMessage"><span class="question-mark" aria-hidden="true">?</span> Do you want to close the contact card?</p>
+    <div class="dialog-actions">
+      <button class="xp-button" value="confirm">Yes</button>
+      <button class="xp-button" value="cancel" autofocus>No</button>
+    </div>
+  </form>
+</dialog>
 <script src="script.js"></script>
 </body>
 </html>

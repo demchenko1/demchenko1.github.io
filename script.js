@@ -7,6 +7,9 @@
   const startMenu = document.getElementById("startMenu");
   const startContact = document.getElementById("startContact");
   const maximize = document.getElementById("maximize");
+  const close = document.getElementById("close");
+  const closeDialog = document.getElementById("closeDialog");
+  const windowBody = contactWindow.querySelector(".window-body");
 
   function setMaximized(maximized) {
     contactWindow.classList.toggle("maximized", maximized);
@@ -25,6 +28,11 @@
   function openWindow() {
     setStartOpen(false);
     contactWindow.hidden = false;
+    if (taskButton.hidden) {
+      setMaximized(true);
+      windowBody.scrollTop = 0;
+    }
+    shortcut.hidden = true;
     taskButton.hidden = false;
     taskButton.setAttribute("aria-pressed", "true");
     windowTitle.focus();
@@ -46,11 +54,19 @@
   maximize.addEventListener("click", () => {
     setMaximized(!contactWindow.classList.contains("maximized"));
   });
-  document.getElementById("close").addEventListener("click", () => {
+  close.addEventListener("click", () => {
+    setStartOpen(false);
+    closeDialog.returnValue = "";
+    closeDialog.showModal();
+  });
+  closeDialog.addEventListener("close", () => {
+    if (closeDialog.returnValue !== "confirm") {
+      close.focus();
+      return;
+    }
     contactWindow.hidden = true;
     taskButton.hidden = true;
-    setMaximized(false);
-    contactWindow.querySelector(".window-body").scrollTop = 0;
+    shortcut.hidden = false;
     shortcut.focus();
   });
 
@@ -72,7 +88,7 @@
     }
   });
 
-  shortcut.hidden = false;
+  setMaximized(true);
   taskButton.hidden = false;
   startButton.hidden = false;
   document.getElementById("windowControls").hidden = false;
@@ -138,7 +154,7 @@
 
   const clock = document.getElementById("clock");
   const updateClock = () => {
-    clock.textContent = new Intl.DateTimeFormat([], {hour:"2-digit", minute:"2-digit"}).format(new Date());
+    clock.textContent = new Intl.DateTimeFormat([], {hour:"2-digit", minute:"2-digit", hour12:false}).format(new Date());
   };
   updateClock();
   setInterval(updateClock, 30000);

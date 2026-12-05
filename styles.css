@@ -26,36 +26,6 @@
   padding-right: 5px;
 }
 
-.logo-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  width: 52px;
-  height: 43px;
-  gap: 3px;
-  transform: skew(-10deg, 7deg) rotate(6deg);
-  filter: drop-shadow(1px 3px 2px #19315355);
-}
-
-.logo-grid i {
-  border-radius: 3px 0 3px 0;
-}
-
-.logo-grid i:nth-child(1) {
-  background: linear-gradient(135deg, #ff9e47, #de401c);
-}
-
-.logo-grid i:nth-child(2) {
-  background: linear-gradient(135deg, #b6df62, #4e8d19);
-}
-
-.logo-grid i:nth-child(3) {
-  background: linear-gradient(135deg, #6ec9ff, #1258bd);
-}
-
-.logo-grid i:nth-child(4) {
-  background: linear-gradient(135deg, #ffe772, #dba211);
-}
-
 .logo-caption {
   text-align: center;
   line-height: 1;
@@ -185,17 +155,16 @@ a.row small {
   height: 34px;
   border-radius: 7px;
   color: white;
-  font: bold 24px Arial, sans-serif;
   box-shadow: inset 0 1px #ffffff77, 0 1px 2px #102e5633;
 }
 
 .telegram {
   border-radius: 50%;
-  background: #087ead;
+  background: #229ed9;
 }
 
 .whatsapp {
-  background: #168a40;
+  background: #178642;
 }
 
 .instagram {
@@ -203,7 +172,7 @@ a.row small {
 }
 
 .linkedin {
-  background: #0a75aa;
+  background: #0a66c2;
 }
 
 .add-contact {
@@ -355,8 +324,9 @@ a:focus-visible {
   background: #153e7970;
 }
 
-.shortcut-icon {
-  font-size: 30px;
+.shortcut-icon,
+.win-mark {
+  object-fit: contain;
 }
 
 .xp-app {
@@ -452,9 +422,9 @@ a:focus-visible {
   cursor: pointer;
 }
 
-.start span {
-  color: #ffda67;
-  font-style: normal;
+.start img {
+  vertical-align: middle;
+  margin-right: 2px;
 }
 
 .start[aria-expanded="true"],

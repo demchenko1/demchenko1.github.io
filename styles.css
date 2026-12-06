@@ -18,31 +18,18 @@
   padding: 10px 5px;
 }
 
-.xp-logo {
+.hero-assistant {
   display: grid;
-  justify-items: center;
-  gap: 9px;
-  border-right: 1px solid #b6c7e0;
+  place-items: center;
   padding-right: 5px;
+  border-right: 1px solid #b6c7e0;
 }
 
-.logo-caption {
-  text-align: center;
-  line-height: 1;
-}
-
-.logo-caption small {
+.hero-assistant img {
   display: block;
-  font-size: 9px;
-}
-
-.logo-caption strong {
-  font-size: clamp(15px, 4vw, 22px);
-}
-
-.logo-caption span {
-  color: #b84522;
-  font-size: .72em;
+  width: min(100%, 136px);
+  height: auto;
+  mix-blend-mode: multiply;
 }
 
 .hero h1 {

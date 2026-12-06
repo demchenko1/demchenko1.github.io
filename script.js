@@ -126,21 +126,35 @@
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   });
 
-  document.getElementById("copyUid").addEventListener("click", async () => {
-    const value = document.getElementById("uid").textContent.trim();
-    const status = document.getElementById("copyStatus");
-    try {
-      await navigator.clipboard.writeText(value);
-    } catch {
-      const t = document.createElement("textarea");
-      t.value = value;
-      document.body.appendChild(t);
-      t.select();
-      document.execCommand("copy");
-      t.remove();
-    }
-    status.textContent = "UID copied!";
-    setTimeout(() => status.textContent = "", 1600);
+  const copyStatus = document.getElementById("copyStatus");
+  let clearCopyStatus;
+  document.querySelectorAll("[data-copy]").forEach(button => {
+    button.addEventListener("click", async () => {
+      const value = document.getElementById(button.dataset.copy).textContent.trim();
+      let copied = false;
+      try {
+        await navigator.clipboard.writeText(value);
+        copied = true;
+      } catch {
+        const field = document.createElement("textarea");
+        field.value = value;
+        field.style.position = "fixed";
+        field.style.opacity = "0";
+        document.body.appendChild(field);
+        field.select();
+        try {
+          copied = document.execCommand("copy");
+        } catch {
+          copied = false;
+        } finally {
+          field.remove();
+          button.focus();
+        }
+      }
+      clearTimeout(clearCopyStatus);
+      copyStatus.textContent = copied ? button.dataset.copied : "Copy failed. Select and copy the text manually.";
+      clearCopyStatus = setTimeout(() => copyStatus.textContent = "", 1600);
+    });
   });
 
   document.querySelectorAll(".collapsible").forEach(panel => {

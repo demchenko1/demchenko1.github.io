@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#0a4fbe">
   <title>Alexander Demchenko - Contact Card</title>
-  <link rel="stylesheet" href="styles.css?v=instagram-square">
+  <link rel="stylesheet" href="styles.css?v=usdt-tron">
 </head>
 <body>
 <div class="desktop">
@@ -67,7 +67,12 @@
             <div class="crypto-lead"><span>🪙</span><span>You can send crypto here.</span></div>
             <div class="uid-box">
               <div><small>BYBIT UID</small><strong id="uid">100711102</strong></div>
-              <button id="copyUid" class="xp-button" type="button">📋 Copy</button>
+              <button id="copyUid" class="xp-button" type="button" data-copy="uid" data-copied="UID copied!" aria-label="Copy Bybit UID">📋 Copy</button>
+            </div>
+            <div class="uid-box wallet-box">
+              <small>USDT · TRON (TRC-20)</small>
+              <button id="copyWallet" class="xp-button" type="button" data-copy="usdtAddress" data-copied="Address copied!" aria-label="Copy USDT TRC-20 address">📋 Copy</button>
+              <code id="usdtAddress" dir="ltr">TFcQ889uYY3S8nkZLxdqNwgEkbLBT6Css2</code>
             </div>
             <p id="copyStatus" class="status" aria-live="polite"></p>
           </div>
@@ -105,6 +110,6 @@
     </div>
   </form>
 </dialog>
-<script src="script.js?v=69fc6ac"></script>
+<script src="script.js?v=usdt-tron"></script>
 </body>
 </html>

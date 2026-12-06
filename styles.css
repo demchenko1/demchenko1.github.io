@@ -221,6 +221,18 @@ a.row small {
   font-size: 17px;
 }
 
+.wallet-box {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  margin-top: 6px;
+}
+
+.wallet-box code {
+  grid-column: 1 / -1;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
 .xp-button {
   min-width: 64px;
   min-height: 34px;

@@ -29,7 +29,7 @@
     setStartOpen(false);
     contactWindow.hidden = false;
     if (taskButton.hidden) {
-      setMaximized(true);
+      setMaximized(false);
       windowBody.scrollTop = 0;
     }
     shortcut.hidden = true;
@@ -88,7 +88,6 @@
     }
   });
 
-  setMaximized(true);
   taskButton.hidden = false;
   startButton.hidden = false;
   document.getElementById("windowControls").hidden = false;

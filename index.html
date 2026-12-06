@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#0a4fbe">
   <title>Alexander Demchenko - Contact Card</title>
-  <link rel="stylesheet" href="styles.css?v=usdt-tron">
+  <link rel="stylesheet" href="styles.css?v=usdt-address-wrap">
 </head>
 <body>
 <div class="desktop">
@@ -70,9 +70,11 @@
               <button id="copyUid" class="xp-button" type="button" data-copy="uid" data-copied="UID copied!" aria-label="Copy Bybit UID">📋 Copy</button>
             </div>
             <div class="uid-box wallet-box">
-              <small>USDT · TRON (TRC-20)</small>
+              <div class="wallet-address">
+                <small>USDT · TRON (TRC-20)</small>
+                <code id="usdtAddress" dir="ltr">TFcQ889uYY3S8nkZLxdqNwgEkbLBT6Css2</code>
+              </div>
               <button id="copyWallet" class="xp-button" type="button" data-copy="usdtAddress" data-copied="Address copied!" aria-label="Copy USDT TRC-20 address">📋 Copy</button>
-              <code id="usdtAddress" dir="ltr">TFcQ889uYY3S8nkZLxdqNwgEkbLBT6Css2</code>
             </div>
             <p id="copyStatus" class="status" aria-live="polite"></p>
           </div>

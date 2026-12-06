@@ -222,15 +222,23 @@ a.row small {
 }
 
 .wallet-box {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
   margin-top: 6px;
 }
 
-.wallet-box code {
-  grid-column: 1 / -1;
+.wallet-address {
+  min-width: 0;
+}
+
+.wallet-address code {
+  display: block;
+  margin-top: 3px;
   font-size: 12px;
   overflow-wrap: anywhere;
+}
+
+.wallet-box .xp-button {
+  flex: none;
+  white-space: nowrap;
 }
 
 .xp-button {

@@ -146,9 +146,18 @@ a.row small {
 }
 
 .telegram {
-  border-radius: 50%;
-  background: #229ed9;
+  position: relative;
+  overflow: hidden;
+  border-radius: 30%;
 }
+
+.telegram img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
 
 .whatsapp {
   background: #178642;

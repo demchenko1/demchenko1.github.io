@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#0a4fbe">
   <title>Alexander Demchenko - Contact Card</title>
-  <link rel="stylesheet" href="styles.css?v=desktop-hills">
+  <link rel="stylesheet" href="styles.css?v=xp-start-profile">
 </head>
 <body>
 <div class="desktop">
@@ -87,14 +87,20 @@
 
   <footer class="taskbar">
     <button id="startButton" class="start" type="button" aria-expanded="false" aria-controls="startMenu" hidden>
-      <img src="icons/windows-xp.svg" alt="" width="22" height="18"> Start
+      <img src="icons/windows-xp.svg" alt="" width="23" height="21">
+      <span>start</span>
     </button>
     <button id="taskButton" class="task-button" type="button" aria-controls="contactWindow" aria-pressed="true" hidden>
       <span aria-hidden="true">📇</span> <span>Alexander Demchenko</span>
     </button>
     <div class="tray"><span>EN</span><span aria-hidden="true">🔊</span><time id="clock">--:--</time></div>
     <nav id="startMenu" class="start-menu" aria-label="Start" hidden>
-      <div class="start-profile">Alexander Demchenko</div>
+      <div class="start-profile">
+        <div class="start-avatar">
+          <img src="icons/bonzi.jpg" alt="" width="44" height="44">
+        </div>
+        <strong>Administrator</strong>
+      </div>
       <button id="startContact" type="button"><span aria-hidden="true">📇</span> Contact Card</button>
     </nav>
   </footer>

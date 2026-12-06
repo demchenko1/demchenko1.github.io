@@ -424,24 +424,37 @@ a:focus-visible {
 }
 
 .start {
+  display: inline-flex;
   flex: none;
-  padding: 0 14px;
+  align-items: center;
+  gap: 5px;
+  padding: 0 14px 1px 9px;
   border: 0;
   border-radius: 0 12px 12px 0;
-  color: white;
-  background: linear-gradient(#34832f, #24671d);
-  font-size: 19px;
+  color: #fff;
+  background:
+    linear-gradient(90deg, #21501670, transparent 13%, transparent 84%, #19451080),
+    linear-gradient(#80c95e 0%, #4d9c30 19%, #317d20 50%, #2b721c 82%, #509635 100%);
+  box-shadow: inset 0 1px #c6ef9a, inset 0 -2px #245e1a, 1px 0 3px #173e65;
+  font-size: 20px;
   font-weight: 700;
   font-style: italic;
+  text-shadow: 1px 2px 2px #234a16;
   cursor: pointer;
 }
 
 .start img {
-  vertical-align: middle;
-  margin-right: 2px;
+  object-fit: contain;
+  filter: drop-shadow(1px 1px 1px #234a1670);
 }
 
-.start[aria-expanded="true"],
+.start:active,
+.start[aria-expanded="true"] {
+  box-shadow: inset 0 2px 6px #123b16aa, inset 0 -1px #80b34e;
+  background-color: #285e20;
+  filter: brightness(.9);
+}
+
 .task-button[aria-pressed="true"] {
   box-shadow: inset 0 2px 5px #092c4b90;
 }
@@ -490,9 +503,36 @@ a:focus-visible {
 }
 
 .start-profile {
-  padding: 12px;
-  background: linear-gradient(#266ed5, #0645a5);
-  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 64px;
+  padding: 7px 9px;
+  border-bottom: 2px solid #efbb69;
+  background: linear-gradient(#1451a7, #2875c9);
+  box-shadow: inset 0 1px #87b5ee;
+  color: #fff;
+  font-size: 16px;
+  text-shadow: 1px 1px 2px #173c78;
+}
+
+.start-avatar {
+  flex: 0 0 46px;
+  display: grid;
+  place-items: center;
+  height: 46px;
+  overflow: hidden;
+  border: 2px solid #ecf7ff;
+  border-radius: 5px;
+  background: #d8eddd;
+  box-shadow: 0 1px 2px #164278;
+}
+
+.start-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  mix-blend-mode: multiply;
 }
 
 .start-menu button {

@@ -300,7 +300,7 @@ a:focus-visible {
   height: 100vh;
   height: 100dvh;
   background:
-    center / cover no-repeat url("meadow.webp"),
+    center / cover no-repeat url("desktop-hills.jpg"),
     radial-gradient(ellipse at 84% 105%, #79aa33 0 32%, transparent 32.3%),
     radial-gradient(ellipse at 16% 130%, #406e27 0 48%, transparent 48.3%),
     linear-gradient(#1a56a7, #5cace5 62%, #acd9ec);
